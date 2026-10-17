@@ -1,0 +1,11 @@
+# Obsidian workspace and cache
+.obsidian/workspace*
+.obsidian/cache/
+.obsidian/plugins/*/data.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Private keys or credentials if any
+*.env
