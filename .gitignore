@@ -9,3 +9,4 @@ Thumbs.db
 
 # Private keys or credentials if any
 *.env
+/copilot/
