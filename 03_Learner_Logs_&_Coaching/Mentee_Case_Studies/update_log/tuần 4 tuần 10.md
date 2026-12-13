@@ -9,7 +9,7 @@ hnay em đi học về 8h kém nên mệt, cho học 5 từ thôi mà về sau c
 
 dạy em cả về các danh từ kết thúc ông sao xanh chiếu sáng dịu thì cho thêm es
 
-![[Pasted image 20261023234030.png]]![[Pasted image 20261023234039.png]]
+![[Pasted image 20261023234030.png]]![[đây là note from vault - kho lưu trữ.png]]
 
 bài hôm qua của cu cậu
 

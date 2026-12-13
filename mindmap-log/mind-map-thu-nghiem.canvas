@@ -1,0 +1,27 @@
+{
+	"nodes":[
+		{"id":"394549ec47bbb385","type":"text","text":"đây là note gốc","x":-125,"y":-20,"width":250,"height":143},
+		{"id":"d53903b2a3429eba","type":"text","text":"đây là note bậc 1 số 4","x":-540,"y":-80,"width":250,"height":60},
+		{"id":"f1292aeb615e6cee","type":"text","text":"đây là note bậc 1 số 2","x":-60,"y":-200,"width":250,"height":60},
+		{"id":"54d8ec9165ddba01","type":"text","text":"đây là note bậc 1 số 2","x":260,"y":123,"width":250,"height":52},
+		{"id":"23101f421deb6ccf","type":"text","text":"đây là note bậc 1 số 1","x":-290,"y":240,"width":250,"height":60},
+		{"id":"d8c4270adc193627","type":"file","file":"file-anh/đây là note from vault - kho lưu trữ.png","x":57,"y":-703,"width":225,"height":400,"color":"3"},
+		{"id":"dbdcff0c5eb183d6","type":"text","text":"đây là cái card","x":393,"y":-522,"width":250,"height":60},
+		{"id":"c79d401a19be0aae","type":"file","file":"03_Learner_Logs_&_Coaching/Mentee_Case_Studies/update_log/làm mindmap này xong mình còn sửa được bài gốc để gắn link - nghĩa là mình bấm vào note trong mindmap để đến được cái chi tiết của bài đăng đấy.md","x":-493,"y":-778,"width":400,"height":400},
+		{"id":"eda76c30859148ab","type":"file","file":"file-anh/Pasted image 20261021213640.png","x":-365,"y":-1112,"width":400,"height":225},
+		{"id":"e703458c859e909e","type":"file","file":"file-anh/Pasted image 20261023233832.png","x":260,"y":-1080,"width":400,"height":225},
+		{"id":"ceac7443b623a181","x":415,"y":-326,"width":250,"height":156,"type":"text","text":"ui, sửa ở mindmap này là sửa được ở các bài - thật sự cẩn thận vì nó sẽ làm hỏng, cái obsidian này sửa ko back lại được \n"}
+	],
+	"edges":[
+		{"id":"89a115b110611587","fromNode":"394549ec47bbb385","fromSide":"top","toNode":"f1292aeb615e6cee","toSide":"bottom"},
+		{"id":"cb45297a0688b407","fromNode":"394549ec47bbb385","fromSide":"right","toNode":"54d8ec9165ddba01","toSide":"left"},
+		{"id":"f2a67c86b2334655","fromNode":"394549ec47bbb385","fromSide":"bottom","toNode":"23101f421deb6ccf","toSide":"top"},
+		{"id":"bd1bf1afeb946bd1","fromNode":"394549ec47bbb385","fromSide":"left","toNode":"d53903b2a3429eba","toSide":"right"},
+		{"id":"2e195ab16cd4c85f","fromNode":"f1292aeb615e6cee","fromSide":"top","toNode":"d8c4270adc193627","toSide":"bottom"},
+		{"id":"60b6b504c71afc33","fromNode":"d8c4270adc193627","fromSide":"right","toNode":"dbdcff0c5eb183d6","toSide":"left"},
+		{"id":"cb64d003729646ce","fromNode":"d8c4270adc193627","fromSide":"top","toNode":"e703458c859e909e","toSide":"bottom"},
+		{"id":"86bb957ba1ea766d","fromNode":"d8c4270adc193627","fromSide":"left","toNode":"c79d401a19be0aae","toSide":"right"},
+		{"id":"15f913df7625d3a4","fromNode":"d8c4270adc193627","fromSide":"top","toNode":"eda76c30859148ab","toSide":"bottom"},
+		{"id":"f231eed6c4190194","fromNode":"d8c4270adc193627","fromSide":"right","toNode":"ceac7443b623a181","toSide":"left"}
+	]
+}
