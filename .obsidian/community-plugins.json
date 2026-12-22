@@ -1,5 +1,7 @@
 [
   "obsidian-git",
   "copilot",
-  "agent-client"
+  "agent-client",
+  "obsidian-minimal-settings",
+  "obsidian-markmind"
 ]
